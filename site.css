@@ -115,3 +115,29 @@ body{padding-bottom:56px}}
   .google-source-btn{right:12px;bottom:12px;padding:10px 14px 10px 12px;font-size:13px}
   .google-source-btn span{display:none}
 }
+
+/* ===== Sticky Stack Cards (pattern 08) ===== */
+.stack { --stack-top: 110px; }
+.stack-item { min-height: 96svh; display: grid; }
+.stack-item:last-child { min-height: 70svh; }
+.stack-card {
+  position: sticky;
+  top: var(--stack-top);
+  align-self: start;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+  padding: 22px;
+  box-shadow: 0 24px 60px rgba(14, 23, 20, .14);
+}
+.stack-card .n { font-family: "Archivo", system-ui, sans-serif; font-size: 40px; color: var(--act); line-height: 1; }
+.stack-item:nth-child(2) .stack-card { margin-top: 12px; }
+.stack-item:nth-child(3) .stack-card { margin-top: 24px; }
+.stack-item:nth-child(4) .stack-card { margin-top: 36px; }
+@media (max-width: 700px) {
+  .stack { --stack-top: 80px; }
+  .stack-item { min-height: 84svh; }
+  .stack-item:last-child { min-height: 70svh; }
+  .stack-card { border-radius: 18px; }
+}
